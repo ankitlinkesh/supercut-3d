@@ -1,0 +1,57 @@
+/* Header-only palette: keep the rest of the site's colours unchanged. */
+.studio-header,
+.studio-navigation-dialog {
+  background: #352354;
+  color: #bed817;
+}
+.studio-header nav[aria-label="Main navigation"] .nav-label {
+  color: #bed817;
+  font-size: 12px;
+  font-weight: 750;
+  letter-spacing: .045em;
+  line-height: 1.3;
+  text-transform: uppercase;
+  padding: 9px 3px;
+}
+.studio-header nav[aria-label="Main navigation"] .nav-label::after {
+  bottom: 0;
+  height: 2px;
+  background: #bed817;
+}
+.studio-header nav[aria-label="Main navigation"] .nav-label:is(:hover, :focus-visible, [data-state="open"]) {
+  color: #bed817;
+}
+.studio-header nav[aria-label="Main navigation"] > span {
+  background: #bed81766;
+}
+.studio-header button[data-testid="button-open-navigation"] {
+  color: #bed817;
+}
+.studio-header :is(a, button):focus-visible,
+.studio-navigation-dialog :is(a, button, summary):focus-visible {
+  outline-color: #bed817;
+}
+.studio-header .brand-mark:focus-visible {
+  outline-color: #bed817;
+  outline-offset: -4px;
+}
+.studio-navigation-dialog :is(a, button, summary, p) {
+  color: #bed817;
+  border-color: #bed81733;
+}
+.studio-navigation-dialog a:hover {
+  background: #bed817;
+  color: #352354;
+}
+.studio-navigation-dialog .studio-navigation-contact {
+  background: #bed817;
+  color: #352354;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .studio-header .brand-mark {
+    transition: padding 220ms ease;
+  }
+  .studio-header .brand-mark:hover {
+    padding-inline: 1.5rem;
+  }
+}
